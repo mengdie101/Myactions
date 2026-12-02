@@ -271,20 +271,14 @@ host-suffix, googleadsserving.cn, reject
 host-suffix, googlesyndication.com, reject
 host-suffix, googletagservices.com, reject
 host-suffix, googletagmanager.com, reject
-host-suffix, video-ad-stats.googlesyndication.com, reject
-host-suffix, tpc.googlesyndication.com, reject
 host-suffix, pagead.google.com, reject
 host-suffix, pagead.l.google.com, reject
-host-suffix, pagead2.googlesyndication.com, reject
 host-suffix, pagead-tpc.l.google.com, reject
 host-suffix, mobileads.google.com, reject
 host-suffix, googlecommerce.com, reject
 host-suffix, blaaaa12.googlecode.com, reject
 host-suffix, badad.googleplex.com, reject
-host-suffix, afs.googlesyndication.com, reject
 host-suffix, afd.l.google.com, reject
-host-suffix, www.googleadservices.com, reject
-host-suffix, www.google-analytics.com, reject
 host, ads.youtube.com, reject
 
 
@@ -379,7 +373,6 @@ host-suffix, gdt.qq.com, reject
 host-suffix, android.rqd.qq.com, reject
 host-suffix, e.qq.com, reject
 host-suffix, beacon.qq.com, reject
-host-suffix, v.gdt.qq.com, reject
 
 
 # >>>>>>>>>>>>>>> ✅ R ✅ <<<<<<<<<<<<<<
@@ -447,14 +440,12 @@ host, ios.video.mpush.qq.com, reject
 host, mtrace.qq.com, reject
 host, p.l.qq.com, reject
 host, pgdt.gtimg.cn, reject
-host, rpt.gdt.qq.com, reject
 host-suffix, trace.qq.com, reject
 host-suffix, tetrack.qq.com, reject
 host-suffix, tpns.tencent.com, reject
 host-suffix, api.poll.video.qq.com, reject
 host-suffix, static-res.qq.com, reject
 host-suffix, stat.tpns.tencent.com, reject
-host, h.trace.qq.com, reject
 host-keyword, omgmta.qq.com, reject
 host-keyword, omgmta1.qq.com, reject
 
@@ -484,10 +475,7 @@ host-suffix, adver.qq.com, reject
 host-suffix, aeventlog.beacon.qq.com, reject
 host-suffix, analy.qq.com, reject
 host-suffix, astrategy.beacon.qq.com, reject
-host-suffix, c.gdt.qq.com, reject
 host-suffix, c.gj.qq.com, reject
-host-suffix, canvas.gdt.qq.com, reject
-host-suffix, d.gdt.qq.com, reject
 host-suffix, d3g.qq.com, reject
 host-suffix, download.sj.qq.com, reject
 host-suffix, dp3.qq.com, reject
@@ -509,7 +497,6 @@ host-suffix, monitor.uu.qq.com, reject
 host-suffix, mqqad.cs0309.html5.qq.com, reject
 host-suffix, mqqad.html5.qq.com, reject
 host-suffix, mqqadr.reader.qq.com, reject
-host-suffix, nc.gdt.qq.com, reject
 host-suffix, news.mpush.qq.com, reject
 host-suffix, news-l.play.ott.video.qq.com, reject
 host-suffix, novelsns.html5.qq.com, reject
@@ -517,14 +504,11 @@ host-suffix, oth.update.mdt.qq.com, reject
 host-suffix, pcbrowser.dd.qq.com, reject
 host-suffix, pmir.3g.qq.com, reject
 host-suffix, pvstat.html5.qq.com, reject
-host-suffix, q.i.gdt.qq.com, reject
 host-suffix, qqshow2-item.qq.com, reject
-host-suffix, rm.gdt.qq.com, reject
 host-suffix, scdown.qq.com, reject
 host-suffix, setting.snswin.qq.com, reject
 host-suffix, sngmta.qq.com, reject
 host-suffix, strategy.beacon.qq.com, reject
-host-suffix, t.gdt.qq.com, reject
 host-suffix, t.sj.qq.com, reject
 host-suffix, ta.qq.com, reject
 host-suffix, tcss.qq.com, reject
@@ -534,7 +518,6 @@ host-suffix, video.ureport.push.qq.com, reject
 host-suffix, video.wap.mpush.qq.com, reject
 host-suffix, vlive.qqvideo.tc.qq.com, reject
 host-suffix, wap.mpush.qq.com, reject
-host-suffix, win.gdt.qq.com, reject
 host-suffix, ws.sj.qq.com, reject
 host-suffix, wxsnsdy.tc.qq.com, reject
 host-suffix, wxsnsdy.video.qq.com, reject
@@ -564,7 +547,7 @@ host, wxsmsdy.video.qq.com, reject
 
 # >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
 # 微博开屏广告预加载
-host, bootpreload.uve.weibo.com
+host, bootpreload.uve.weibo.com, reject
 
 
 # >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
@@ -595,35 +578,21 @@ host-suffix, -normal-lq.zijieapi.com, reject
 # > 运营商劫持
 host-suffix, 189key.com, reject
 host-suffix, bkyhq.cn, reject
-host-suffix, gscxs.cn, reject
-host-suffix, hbssjd.cn, reject
-host-suffix, hyunke.com, reject
-host-suffix, jsncke.com, reject
 host-suffix, junkucm.com, reject
 host-suffix, lvehaisen.com, reject
-host-suffix, tt114.net, reject
-host-suffix, urlaw.cn, reject
-host-suffix, urlet.cn, reject
 host-suffix, wsgblw.com, reject
 host-suffix, xchmai.com, reject
 host-suffix, ygyzx.cn, reject
-host-suffix, zmlled.cn, reject
 
 # > 隐私保护
-host-suffix, airpr.com, reject
 host-suffix, hotjar.com, reject
 host-suffix, hotjar.io, reject
 host-suffix, hs-analytics.net, reject
 host-suffix, kissmetrics.com, reject
 host-suffix, liadm.com, reject
 host-suffix, mparticle.com, reject
-host-suffix, nexac.com, reject
 host-suffix, nr-data.net, reject
-host-suffix, pardot.com, reject
 host-suffix, parrable.com, reject
-host-suffix, petametrics.com, reject
-host-suffix, predic.io, reject
-host-suffix, seewhy.com, reject
 host-suffix, segment.io, reject
 host-suffix, segmentify.com, reject
 host-suffix, sentiance.com, reject
@@ -631,23 +600,31 @@ host-suffix, serverbid.com, reject
 host-suffix, sessionm.com, reject
 host-suffix, smartlook.com, reject
 host-suffix, socdm.com, reject
-host-suffix, socialannex.com, reject
-host-suffix, socialbakers.com, reject
-host-suffix, sociaplus.com, reject
-host-suffix, stathat.com, reject
-host-suffix, stats-locations.com, reject
 host-suffix, tagcommander.com, reject
-host-suffix, tailtarget.com, reject
 host-suffix, tapad.com, reject
 host-suffix, tapfiliate.com, reject
-host-suffix, tapinfluence.com, reject
-host-suffix, tapstream.com, reject
-host-suffix, tend.io, reject
-host-suffix, trackingio.com, reject
 host-suffix, woopra.com, reject
-host-suffix, wootric.com, reject
-host-suffix, wowanalytics.co.uk, reject
-host-suffix, zoomanalytics.co, reject
 host-suffix, ads.linkedin.com, reject
-host, analytics.slashdotmedia.com, reject
 host, zgsdk.zhugeio.com, reject
+
+host-suffix, clarity.ms, reject
+host-suffix, fullstory.com, reject
+host-suffix, logrocket.com, reject
+host-suffix, heap.io, reject
+host-suffix, heapanalytics.com, reject
+host-suffix, amplitude.com, reject
+host-suffix, mixpanel.com, reject
+host-suffix, statcounter.com, reject
+host-suffix, histats.com, reject
+host-suffix, matomo.org, reject
+host-suffix, piwik.pro, reject
+host-suffix, plausible.io, reject
+
+host-suffix, scorecardresearch.com, reject
+host-suffix, quantserve.com, reject
+host-suffix, krxd.net, reject
+host-suffix, bluekai.com, reject
+host-suffix, demdex.net, reject
+host-suffix, rlcdn.com, reject
+host-suffix, adsrvr.org, reject
+host-suffix, rubiconproject.com, reject
