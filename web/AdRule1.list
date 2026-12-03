@@ -22,10 +22,6 @@ host-keyword, miaozhen, reject
 host-keyword, ad-sign.byteimg.com, reject
 ;host-keyword, tos.pstatp.com, reject
 host-keyword, asiad.byteactivity, reject
-host-keyword, pangolin-sdk-toutiao, reject
-host-keyword, pangolin.snssdk.com, reject
-host-keyword, pglstatp-toutiao, reject
-host-keyword, video-cn.snssdk.com, reject
 host-keyword, getui.com, reject
 
 # > 收集用户隐私联盟，若有问题自行设置白名单
