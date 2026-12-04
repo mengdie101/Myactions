@@ -20,7 +20,6 @@
 # > 广告联盟
 host-keyword, miaozhen, reject
 host-keyword, ad-sign.byteimg.com, reject
-;host-keyword, tos.pstatp.com, reject
 host-keyword, asiad.byteactivity, reject
 host-keyword, getui.com, reject
 
@@ -291,10 +290,6 @@ host-keyword, kepler.jd.com, reject
 host-keyword, bdsp.x.jd.com, reject
 host-keyword, keplerapi.jd.com, reject
 host-keyword, mapi.m.jd.com, reject
-# 屏蔽DNS
-host, dns.jd.com, reject
-IP-CIDR, 101.124.19.122/32, reject
-IP6-CIDR, 2402:db40:5100:1011::5/128, reject
 
 
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
@@ -488,7 +483,6 @@ host-suffix, oth.str.mdt.qq.com, reject
 host-suffix, l.qq.com, reject
 host, adsmind.apdcdn.tc.qq.com, reject
 host, livep.l.t002.ottcn.com, reject
-host, pgdt.ugdtimg.com, reject
 host, splashqqlive.gtimg.com, reject
 host, wa.gtimg.com, reject
 host, wxsnsdy.wxs.qq.com, reject
@@ -544,12 +538,10 @@ host-suffix, kissmetrics.com, reject
 host-suffix, liadm.com, reject
 host-suffix, mparticle.com, reject
 host-suffix, nr-data.net, reject
-host-suffix, parrable.com, reject
 host-suffix, segment.io, reject
 host-suffix, segmentify.com, reject
 host-suffix, sentiance.com, reject
 host-suffix, serverbid.com, reject
-host-suffix, sessionm.com, reject
 host-suffix, smartlook.com, reject
 host-suffix, socdm.com, reject
 host-suffix, tagcommander.com, reject
@@ -574,8 +566,6 @@ host-suffix, plausible.io, reject
 
 host-suffix, scorecardresearch.com, reject
 host-suffix, quantserve.com, reject
-host-suffix, krxd.net, reject
-host-suffix, bluekai.com, reject
 host-suffix, demdex.net, reject
 host-suffix, rlcdn.com, reject
 host-suffix, rubiconproject.com, reject
