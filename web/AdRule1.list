@@ -329,7 +329,6 @@ host-suffix, sdk.open.talk.igexin.com, reject
 
 # >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
 # > QQ音乐
-host, us.l.qq.com, reject
 host, tmeadcomm.y.qq.com, reject
 host, ad.tencentmusic.com, reject
 host, adstats.tencentmusic.com, reject
@@ -393,7 +392,6 @@ host, btrace.video.qq.com, reject
 host, info4.video.qq.com, reject
 host, info6.video.qq.com, reject
 host, ios.video.mpush.qq.com, reject
-host, p.l.qq.com, reject
 host-suffix, trace.qq.com, reject
 host-suffix, tetrack.qq.com, reject
 host-suffix, tpns.tencent.com, reject
@@ -405,7 +403,6 @@ host-keyword, omgmta1.qq.com, reject
 
 # >  腾讯
 host-suffix, news.ssp.qq.com, reject
-host-suffix, news.l.qq.com, reject
 host-suffix, activeqq.3g.qq.com, reject
 host-suffix, ad.qq.com, reject
 host-suffix, adping.qq.com, reject
@@ -438,8 +435,6 @@ host-suffix, j.wit.qq.com, reject
 host-suffix, jqmt.qq.com, reject
 host-suffix, jrlt.beacon.qq.com, reject
 host-suffix, jsqmt.qq.com, reject
-host-suffix, lives.l.qq.com, reject
-host-suffix, livep.l.qq.com, reject
 host-suffix, livep.l.ott.video.qq.com, reject
 host-suffix, lives.l.ott.video.qq.com, reject
 host-suffix, masdk.3g.qq.com, reject
